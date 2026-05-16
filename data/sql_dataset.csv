@@ -1,0 +1,21 @@
+id,category,question,reference_answer,key_points,correct_sample_answer,incorrect_sample_answer
+s1,SQL,What is SQL?,SQL (Structured Query Language) is used to manage and manipulate relational databases.,definition|purpose|example,SQL is used to query, insert, update, and delete data in databases.,SQL is a frontend language.
+s2,SQL,What is a database?,A database is an organized collection of structured data.,definition|storage|types,Databases store and manage data efficiently for retrieval.,A database is only used for UI design.
+s3,SQL,What is a table?,A table is a collection of related data organized in rows and columns.,definition|structure|example,A table stores records in rows and attributes in columns.,A table is a programming function.
+s4,SQL,What is a primary key?,A primary key uniquely identifies each record in a table.,definition|uniqueness|constraint,It ensures no duplicate or null values in a column.,Primary key allows duplicate values.
+s5,SQL,What is a foreign key?,A foreign key links one table to another.,definition|relationship|constraint,It establishes relationships between tables.,Foreign key is always unique.
+s6,SQL,What is a query?,A query is a request to retrieve or manipulate data from a database.,definition|command|example,Queries are written using SQL statements like SELECT.,Query is a database itself.
+s7,SQL,What is SELECT statement?,SELECT is used to retrieve data from a database.,definition|syntax|example,SELECT fetches specific columns or all data from a table.,SELECT deletes data.
+s8,SQL,What is INSERT statement?,INSERT is used to add new records to a table.,definition|data entry|example,INSERT adds rows of data into a database table.,INSERT removes records.
+s9,SQL,What is UPDATE statement?,UPDATE modifies existing records in a table.,definition|modify|example,UPDATE changes data in specified rows.,UPDATE creates tables.
+s10,SQL,What is DELETE statement?,DELETE removes records from a table.,definition|remove|example,DELETE removes rows based on conditions.,DELETE adds new rows.
+s11,SQL,What is WHERE clause?,WHERE filters records based on conditions.,definition|filter|example,It is used to retrieve specific rows matching criteria.,WHERE sorts data.
+s12,SQL,What is JOIN?,JOIN combines rows from multiple tables.,definition|types|example,JOIN retrieves related data from different tables.,JOIN deletes tables.
+s13,SQL,What is INNER JOIN?,INNER JOIN returns matching records from both tables.,definition|matching|example,It shows only rows with matching values in both tables.,INNER JOIN returns all records.
+s14,SQL,What is LEFT JOIN?,LEFT JOIN returns all records from left table and matched from right.,definition|types|example,It includes unmatched rows from the left table.,LEFT JOIN returns only right table data.
+s15,SQL,What is GROUP BY?,GROUP BY groups rows with similar values.,definition|aggregation|example,It is used with aggregate functions like COUNT or SUM.,GROUP BY sorts data only.
+s16,SQL,What is HAVING clause?,HAVING filters grouped data.,definition|filter|aggregation,It works with GROUP BY to filter aggregated results.,HAVING works without grouping.
+s17,SQL,What is index?,An index improves database query performance.,definition|optimization|example,Indexes speed up data retrieval operations.,Index slows down queries always.
+s18,SQL,What is normalization?,Normalization organizes data to reduce redundancy.,definition|forms|benefits,It improves data integrity and efficiency.,Normalization increases duplication.
+s19,SQL,What is a view?,A view is a virtual table based on a query.,definition|virtual|use,Views simplify complex queries and improve security.,View stores data permanently.
+s20,SQL,What is stored procedure?,A stored procedure is a precompiled SQL code stored in database.,definition|reuse|performance,It allows reuse of SQL logic and improves performance.,Stored procedure is a table.
